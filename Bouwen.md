@@ -34,4 +34,6 @@ Ik werk aan de hand van 5 gekozen code conventions uit [deze bron](https://googl
 
 # Process
 
-### 📆 20 november 2023
+### 📆 21 november 2023
+
+Vandaag ben ik begonnen met het opnieuw schrijven van mijn code.
