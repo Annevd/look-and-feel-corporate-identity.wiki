@@ -4,4 +4,4 @@ In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voere
 
 Om deze opdracht te beginnen heb ik de opdracht goed doorgelezen en geïnventariseerd wat de bedoeling is en wat er allemaal nog gedaan moet worden.
 Ten eerste ga ik tijdens deze opdracht ook nog de nodige aanpassingen maken in onze Living styleguide, en deze zoveel mogelijk aanhouden voor deze website. 
-Omdat ik verder ga aan mijn website van vorige opdracht, moet ik een aantal dingen aanpassen om zo de huisstijl aan te houden. Deze aanpassingen heb ik in de issues van deze repository gezet.
+Omdat ik verder ga aan mijn website van vorige opdracht, ga ik verder met de feedback en moet ik een aantal dingen aanpassen om zo de huisstijl aan te houden. Deze aanpassingen heb ik in de issues van deze repository gezet.
