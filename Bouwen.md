@@ -34,6 +34,101 @@ Ik werk aan de hand van 5 gekozen code conventions uit [deze bron](https://googl
 
 # Process
 
-### 📆 21 november 2023
+### 📆 20 november 2023
 
-Vandaag ben ik begonnen met het opnieuw schrijven van mijn code.
+Vandaag ben ik begonnen met het alvast opzetten van een aantal buttons. Omdat ik geen tijd had om vandaag al mijn code te herschrijven heb ik deze voor nu gemaakt in codepen.
+
+**Opzet voor sorteer menu:**
+```HTML
+<form>
+   <label class="sort" for="sort">Sorteer op</label>
+   <select name="sort" id="sort">
+    <option value="volvo">Populariteit</option>
+    <option value="saab">Nieuwste tot oudste</option>
+    <option value="opel">Oudste tot nieuwste</option>
+    <option value="audi">Meest recent</option>
+  </select>
+</form>
+```
+```CSS
+form {
+  display: flex;
+  align-items: center;
+}
+
+form select {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.75rem;
+  border: none;
+  outline: 0;
+  font-family: AvenirMedium 'sans serif';
+  font-size: 1rem;
+}
+
+form label {
+  margin-right: 1rem;
+  font-family:  Verdana, Arial, Helvetica, sans-serif;
+}
+```
+
+**Opzet voor leeslijst knop:**
+
+```HTML
+<div class="container">
+<button>
+  <i class='bx bx-plus'></i>
+  <p>Leeslijst</p>
+  <p>(3)</p>
+</button>
+<div>
+```
+```CSS
+.container {
+  max-width: 8rem;
+}
+
+button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.25rem 0.5rem;
+  width: 100%;
+  border-radius: 0.75rem;
+  border: none;
+  background-color: black;
+}
+
+button i {
+  font-size: 1.5rem;
+  color: white;
+}
+
+p {
+  color: white
+}
+```
+
+**Opzet voor overige knoppen:**
+
+```HTML
+<button>
+  <i class='bx bxs-trash' ></i>
+</button>
+```
+```CSS
+button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem;
+  border-radius: 0.75rem;
+  border: none;
+  background-color: white;
+  padding: 0.5rem;
+}
+
+i {
+  font-size: 1.5rem;
+  color: red;
+}
+```
