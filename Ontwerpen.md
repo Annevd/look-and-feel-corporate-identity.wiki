@@ -1,1 +1,1 @@
-gyudgyu
+Omdat de opdrachtgever vrij tevreden was over de layout en uitstraling van mijn pagina, hoef ik niet een heel nieuw ontwerp daarvoor te maken. Wel komen er een paar nieuwe en extra functionaliteiten.
