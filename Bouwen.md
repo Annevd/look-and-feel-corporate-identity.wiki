@@ -132,3 +132,11 @@ i {
   color: red;
 }
 ```
+### 📆 21 november 2023
+
+Vandaag heb ik mij bezig gehouden met het herschrijven en verbeteren van mijn code. Ik heb mij dit keer vooral gefocust op de CSS omdat er heel veel dingen dubbel stonden of onnodig waren. Ook heb ik class-names verbeterd en hopelijk duidelijker gemaakt. Waar mogelijk heb ik ook divs veranderd in een meer semantisch element zoals een ```<section>```. Daarnaast heb ik de buttons die ik gister gemaakt heb (zie hierboven) op o.a. de nieuwe pagina 'Leeslijst' en de originele pagina verwerkt.
+
+Tot slot heb ik aan de hand van onze Living Styleguide nog een font fallback toegevoegd zoals geleerd in de les Koop van maandag 20 november: 
+```CSS 
+font-family: AvenirMedium, Arial;
+```
