@@ -140,3 +140,7 @@ Tot slot heb ik aan de hand van onze Living Styleguide nog een font fallback toe
 ```CSS 
 font-family: AvenirMedium, Arial;
 ```
+
+### 📆 22 november 2023
+
+Om de leeslijst en de uitleen geschiedenis visueel van elkaar te scheiden heb ik andere boeken en boekcovers toegevoegd aan de leeslijst pagina.
