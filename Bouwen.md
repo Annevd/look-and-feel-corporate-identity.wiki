@@ -143,4 +143,47 @@ font-family: AvenirMedium, Arial;
 
 ### 📆 22 november 2023
 
-Om de leeslijst en de uitleen geschiedenis visueel van elkaar te scheiden heb ik andere boeken en boekcovers toegevoegd aan de leeslijst pagina.
+Om de leeslijst en de uitleengeschiedenis visueel van elkaar te scheiden heb ik andere boeken en boekcovers toegevoegd aan de leeslijst pagina.
+
+### 📆 23 november 2023
+
+Ik heb op verzoek van de opdrachtgever het stukje van de aanbevolen activiteiten veranderd. In plaats van 6 losse activiteiten, is er nu één uitgelicht. Achter deze activiteit staan nog 2 geblurde activiteiten om duidelijk te maken dat er nog meer zijn (zie ook 'meer' knop).
+
+Op een klein scherm heb ik dit gedaan door een grid te maken met 8 columns ```(grid-template-columns: repeat(8, 1fr);``` om het mogelijk te maken de foto's onder elkaar te overlappen. Op grotere schermen maak ik gebruik van media-queries om het aantal grid-columns te verhogen om meer controle over de grootte van de foto's te krijgen. De hoogte van de uitgelichte foto is 100% en de twee foto's erachter 80%.
+
+Ook heb ik een simpele pagination gemaakt:
+```HTML
+<div class="page-container">
+    <ul>
+        <li>Vorige</li>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+        <li>4</li>
+        <li>Volgende</li>
+    </ul>
+</div>
+```
+
+```CSS
+.page-container{
+    display:flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.page-container ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.page-container li {
+    margin: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--border-radius);
+}
+
+.page-container li:nth-of-type(2) {
+    background: white;
+}
+```
