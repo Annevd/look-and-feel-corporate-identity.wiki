@@ -44,3 +44,11 @@ Ook voor buttons heb ik gebruik gemaakt van mijn eigen interpretatie. Wat wél b
 Voor mijn knoppen gebruikt ik een witte achtergrond met een box-shadow en dezelfde donkergrijze kleur voor de tekst.
 
 ![image](https://github.com/Annevd/look-and-feel-corporate-identity/assets/144004647/fe69bd01-7bbc-495d-bb5e-0fe62c4b0330)
+
+## Illustraties
+
+Voor illustraties heb ik gekeken naar de beeldbank van OBA. Hierin staan allemaal illustraties speciaal gemaakt voor OBA.
+Ik heb hier ook een van gepakt.
+
+![image](https://github.com/Annevd/look-and-feel-corporate-identity/assets/144004647/b3f2a697-0f11-4fe5-9a3d-8abc63558379)
+
