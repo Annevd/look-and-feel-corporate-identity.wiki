@@ -38,3 +38,9 @@ Zie de [Living styleguide](https://yujing-student.github.io/look-and-feel-living
 ![image](https://github.com/Annevd/look-and-feel-corporate-identity/assets/144004647/ae515349-ce2f-44e5-8657-6ee2e3c82514)
 
 ## Buttons
+
+Ook voor buttons heb ik gebruik gemaakt van mijn eigen interpretatie. Wat wél belangrijk is en wat onze opdrachtgeven Mark Vos ook zei, is dat de knoppen beter niet rood kunnen zijn. Dit lijkt namelijk heel alarmerend waardoor de gebruiker het gevoel krijgt dat ze iets fout gedaan hebben. 
+
+Voor mijn knoppen gebruikt ik een witte achtergrond met een box-shadow en dezelfde donkergrijze kleur voor de tekst.
+
+![image](https://github.com/Annevd/look-and-feel-corporate-identity/assets/144004647/fe69bd01-7bbc-495d-bb5e-0fe62c4b0330)
