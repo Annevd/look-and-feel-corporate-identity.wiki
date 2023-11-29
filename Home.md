@@ -5,4 +5,5 @@ Welcome to the look-and-feel-corporate-identity wiki!
 * [🔨 Bouwen](https://github.com/Annevd/look-and-feel-corporate-identity/wiki/Bouwen)
 * [📁 Integreren](https://github.com/Annevd/look-and-feel-corporate-identity/wiki/Integreren)
 * [🎮 Testen](https://github.com/Annevd/look-and-feel-corporate-identity/wiki/Testen)
+* [🏠 Huisstijl](https://github.com/Annevd/look-and-feel-corporate-identity/wiki/Huisstijl)
 * [🏃‍♀️ Sprint review](https://github.com/Annevd/look-and-feel-corporate-identity/wiki/Sprint-review)
