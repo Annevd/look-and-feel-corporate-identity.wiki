@@ -6,7 +6,7 @@ We hebben dit keer de sprint review bij OBA Oosterdok gehouden. Ik heb mijn webs
 
 Daarbij heb ik alle veranderingen en functies aanwezig op mijn pagina toegelicht en laten zien hoe het werkte. Hierop heb ik daarna feedback gekregen.
 
-## **Feedback:**
+## **Feedback**
 
 * De kleur rood als hover is eigenlijk ook al te heftig, ook liever geen zwart. Gebruik bijvoorbeeld een van de steunkleuren zoals groen. Je mag best een beetje afwijken.
 * Maak de knoppen voor de leeslijst consistent. Dus de knoppen in de popup hetzelfde maken als die op de main pagina.
@@ -14,7 +14,7 @@ Daarbij heb ik alle veranderingen en functies aanwezig op mijn pagina toegelicht
 * De huidige leeslijstpagina is nog een beetje onduidelijk. Waarom kan je boeken die al op je leeslijst staan op nog een lijst toevoegen? Dit geeft het idee alsof je nog niet ín de lijst zit. Je kan bijvoorbeeld een begin pagina maken met aanbevolen boeken die je daar op een lijst zou kunnen toevoegen en dat als je verder klikt dat je naar de echte leeslijst gaat. Daar kan je dan wel hetzelfde idee toepassen maar dan wel het icoontje van toevoegen veranderen.
 
 
-## **Wat ging goed:**
+## **Wat ging goed**
 
 - Ik heb met grid geëxperimenteerd met het overlappen van elementen om zo een leuk overlappend effect te krijgen bij de aanbevolen activiteiten.
 - Afgelopen sprint had ik elke keer het probleem dat op mobiel 100vh niet goed werkte door de extra bars die safari op iPhone bijvoorbeeld heeft. Uiteindelijk ben ik er achter gekomen dat dynamic viewer height (dvh) bestaat dat precies hiervoor gemaakt is. Dit heeft dat probleem opgelost.
